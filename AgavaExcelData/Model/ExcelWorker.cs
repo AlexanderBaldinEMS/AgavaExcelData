@@ -5,8 +5,8 @@ using System.Data;
 using System.IO;
 using System.Linq;
 using Spire.Xls;
-using AgavaExcelData.Data;
 using System.Runtime.CompilerServices;
+using AgavaExcelData.Data;
 
 namespace AgavaExcelData.Model
 {
@@ -144,7 +144,7 @@ namespace AgavaExcelData.Model
         {
             try
             {
-                _eventLogger.Write("Добавление в таблицу старта дозирования.");
+                _eventLogger.Write("Добавление в таблицу - Cтарт дозирования.");
 
                 using (var workbook = new Workbook())
                 {
@@ -175,7 +175,7 @@ namespace AgavaExcelData.Model
         {
             try
             {
-                _eventLogger.Write("Добавление в таблицу завершения дозирования.");
+                _eventLogger.Write("Добавление в таблицу - Завершения дозирования.");
 
                 using (var workbook = new Workbook())
                 {
